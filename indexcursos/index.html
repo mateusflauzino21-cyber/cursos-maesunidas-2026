@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartaz Cursos Gratuitos Londrina - Janeiro 2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .bg-gradient-brand { background: linear-gradient(135deg, #0054a6 0%, #003366 100%); }
+        
+        .text-shadow-strong {
+            text-shadow: 0 4px 6px rgba(0,0,0,0.3), 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .course-card { transition: all 0.3s ease; }
+        .course-card:hover { transform: translateY(-5px); }
+        
+        .banner-container { width: 300px; height: 120px; margin: 0 auto; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+        .img-banner { max-width: 100%; max-height: 100%; object-fit: contain; }
+        
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.4; }
+        }
+        .badge-senac-yellow {
+            animation: blink 1s infinite;
+            background-color: #fef08a; /* yellow-200 */
+            color: #1e3a8a; /* blue-900 */
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: 900;
+            font-size: 9px;
+            text-transform: uppercase;
+            display: inline-flex;
+            align-items: center;
+            white-space: nowrap;
+        }
+
+        @media (max-width: 640px) { .banner-container { width: 140px; height: 60px; } }
+    </style>
+</head>
+<body class="bg-gray-100 min-h-screen pb-12">
+
+    <!-- Cabeçalho Principal -->
+    <header class="bg-gradient-brand text-white shadow-xl">
+        <div class="max-w-6xl mx-auto px-4 py-16 text-center">
+            <h1 class="text-4xl md:text-7xl font-extrabold uppercase tracking-tighter leading-tight text-shadow-strong">
+                Cursos Gratuitos 2026
+            </h1>
+            <p class="text-yellow-400 font-bold tracking-widest text-base md:text-2xl mt-4">CLUBE DE MÃES UNIDAS • LONDRINA/PR</p>
+            
+            <div class="mt-10 inline-flex items-center gap-6 bg-white/10 p-6 rounded-[32px] border border-white/20 backdrop-blur-md shadow-2xl">
+                <i class="fas fa-calendar-check text-yellow-400 text-4xl"></i>
+                <div class="text-left">
+                    <p class="text-[11px] font-bold uppercase opacity-80 tracking-widest">Inscrições Presenciais</p>
+                    <p class="text-xl md:text-2xl font-black italic">19 de Janeiro • 08h30 às 16h30</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Logos -->
+    <div class="bg-white shadow-md border-b border-gray-100">
+        <div class="max-w-6xl mx-auto px-4 py-8">
+            <div class="flex flex-row justify-center items-start gap-4 md:gap-16 text-center">
+                <div class="banner-container">
+                    <img src="https://i.postimg.cc/zDQQC7Gj/Clube-de-Maes-Unidas-Londrina-logo.webp" alt="Logo Clube de Mães Unidas" class="img-banner">
+                </div>
+                <div class="banner-container flex flex-col items-center">
+                    <img src="https://i.postimg.cc/xjZZv513/logo-pref2019p.jpg" alt="Logo Prefeitura de Londrina" class="img-banner">
+                    <p class="text-[10px] md:text-xs font-black text-black uppercase tracking-widest -mt-4">Secretaria de Assistência Social</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-6xl mx-auto px-4 mt-12 space-y-20">
+
+        <!-- BELEZA -->
+        <section id="beleza" class="scroll-mt-24 space-y-8">
+            <div class="border-l-[12px] border-pink-600 pl-5">
+                <h2 class="text-3xl font-black text-pink-600 uppercase">Beleza e Cuidados</h2>
+                <p class="text-pink-500 font-bold text-sm uppercase tracking-widest mt-1">Requisito: Idade mínima 16 anos</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Barbearia -->
+                <div class="bg-white p-8 rounded-[35px] shadow-lg flex flex-col justify-between course-card border-t-[6px] border-pink-600">
+                    <div>
+                        <h4 class="font-black text-2xl text-gray-800 uppercase leading-tight">Barbearia</h4>
+                        <div class="mt-4 space-y-2">
+                            <a href="https://forms.gle/9emE72K482Spz35N7" target="_blank" class="block w-full text-center bg-pink-600 text-white py-3 rounded-xl font-black text-xs uppercase hover:opacity-90">Tarde • Roseiral</a>
+                            <a href="https://forms.gle/acpL73mLw7fGd6Bd8" target="_blank" class="block w-full text-center bg-pink-600 text-white py-3 rounded-xl font-black text-xs uppercase hover:opacity-90">Noite • Roseiral</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Cabeleireiro -->
+                <div class="bg-white p-8 rounded-[35px] shadow-lg flex flex-col justify-between course-card border-t-[6px] border-pink-600">
+                    <div>
+                        <span class="bg-pink-100 text-pink-700 text-[10px] font-black px-3 py-1 rounded-full uppercase">Longa Duração</span>
+                        <h4 class="font-black text-2xl text-gray-800 uppercase mt-3">Cabeleireiro</h4>
+                        <p class="text-xs text-gray-500 font-bold mt-1 uppercase">Manhã • Roseiral</p>
+                    </div>
+                    <a href="https://forms.gle/K2Frx97Xs5krwRSz6" target="_blank" class="mt-6 block w-full text-center bg-pink-600 text-white font-black py-4 rounded-2xl uppercase text-xs shadow-lg">Inscrever Online</a>
+                </div>
+                <!-- Manicure -->
+                <div class="bg-white p-8 rounded-[35px] shadow-lg flex flex-col justify-between course-card border-t-[6px] border-pink-600">
+                    <div>
+                        <h4 class="font-black text-2xl text-gray-800 uppercase">Manicure e Pedicure</h4>
+                        <div class="mt-4 space-y-2">
+                            <a href="https://forms.gle/p3mDRHMpWjYzd2H26" target="_blank" class="block w-full text-center bg-pink-600 text-white py-3 rounded-xl font-black text-xs uppercase">Manhã • Roseiral</a>
+                            <a href="https://forms.gle/iiehkPbhLG21dABo8" target="_blank" class="block w-full text-center bg-pink-600 text-white py-3 rounded-xl font-black text-xs uppercase">Tarde • Roseiral</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ESTÉTICA -->
+        <section id="estetica" class="scroll-mt-24 space-y-8">
+            <div class="border-l-[12px] border-purple-600 pl-5">
+                <h2 class="text-3xl font-black text-purple-600 uppercase">Estética e Olhar</h2>
+                <p class="text-purple-500 font-bold text-sm uppercase tracking-widest mt-1">Requisito: Idade mínima 16 anos</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Designer Sobrancelha -->
+                <div class="bg-white p-8 rounded-[40px] border-t-[6px] border-purple-600 shadow-lg course-card">
+                    <h4 class="font-black text-xl text-gray-800 uppercase mb-4">Designer de Sobrancelha</h4>
+                    <div class="space-y-2">
+                        <a href="https://forms.gle/j2WEaH9gkZJyN7Bd9" target="_blank" class="block text-center bg-purple-600 text-white p-3 rounded-xl font-black text-[10px] uppercase">Manhã</a>
+                        <a href="https://forms.gle/amnd159XsDH8X1F28" target="_blank" class="block text-center bg-purple-600 text-white p-3 rounded-xl font-black text-[10px] uppercase">Tarde</a>
+                        <a href="https://forms.gle/rW3U17DcGueousk47" target="_blank" class="block text-center bg-purple-600 text-white p-3 rounded-xl font-black text-[10px] uppercase">Noite</a>
+                    </div>
+                </div>
+                <!-- Cílios -->
+                <div class="bg-white p-8 rounded-[40px] shadow-lg flex flex-col justify-between course-card border-t-[6px] border-purple-600">
+                    <div>
+                        <div class="flex items-center gap-2 mb-2">
+                            <h4 class="font-black text-xl text-gray-800 uppercase leading-tight">Extensão de Cílios</h4>
+                        </div>
+                        <div class="mt-4 space-y-3">
+                            <div class="flex flex-col gap-1">
+                                <a href="https://forms.gle/4S5wQJopt96Nizo5A" target="_blank" class="flex items-center justify-center gap-2 bg-purple-600 text-white p-3 rounded-xl font-black text-[10px] uppercase shadow-md">
+                                    <span>Volume Russo (Manhã)</span>
+                                    <span class="badge-senac-yellow">SENAC</span>
+                                </a>
+                            </div>
+                            <a href="https://forms.gle/c2XaZHfjsxFBC7HA8" target="_blank" class="block text-center bg-purple-600 text-white p-3 rounded-xl font-black text-[10px] uppercase">Fio a Fio (Noite)</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Quick Massage -->
+                <div class="bg-white p-8 rounded-[40px] shadow-lg flex flex-col justify-between course-card border-t-[6px] border-purple-600">
+                    <div>
+                        <div class="flex items-center gap-2 mb-1">
+                            <h4 class="font-black text-xl text-gray-800 uppercase leading-tight">Quick Massage</h4>
+                            <span class="badge-senac-yellow">SENAC</span>
+                        </div>
+                        <p class="text-xs text-gray-500 font-bold mt-1 uppercase italic">Tarde • Roseiral</p>
+                    </div>
+                    <a href="https://forms.gle/vaBkuSXMWbN1TKNF6" target="_blank" class="mt-6 block w-full text-center bg-purple-600 text-white font-black py-4 rounded-2xl uppercase text-xs shadow-lg">Inscrever Online</a>
+                </div>
+                <!-- Lash / Brow -->
+                <div class="bg-white p-8 rounded-[40px] shadow-lg flex flex-col justify-between course-card border-t-[6px] border-purple-600">
+                    <div>
+                        <h4 class="font-black text-xl text-gray-800 uppercase leading-tight">Lash Lifting & Brow Lamination</h4>
+                        <div class="mt-4 space-y-2">
+                            <a href="https://forms.gle/Lr12EhMzyYjV57qM8" target="_blank" class="block text-center bg-purple-600 text-white p-3 rounded-xl font-black text-[10px] uppercase">Turma Tarde</a>
+                            <a href="https://forms.gle/tkgGzU3Avxy8dNy97" target="_blank" class="block text-center bg-purple-600 text-white p-3 rounded-xl font-black text-[10px] uppercase">Turma Noite</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Depilação -->
+                <div class="bg-white p-8 rounded-[40px] shadow-lg flex flex-col justify-between course-card border-t-[6px] border-purple-600">
+                    <div>
+                        <h4 class="font-black text-xl text-gray-800 uppercase">Depilação & Epilação</h4>
+                        <div class="mt-4 space-y-2">
+                            <a href="https://forms.gle/jjSaKtwY97PHsA8KA" target="_blank" class="block text-center bg-purple-600 text-white p-3 rounded-xl font-black text-[10px] uppercase">Depilação (Manhã)</a>
+                            <a href="https://forms.gle/CnmfhA2jd1YW2VEC8" target="_blank" class="block text-center bg-purple-600 text-white p-3 rounded-xl font-black text-[10px] uppercase">Egípcia Facial (Tarde)</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GASTRONOMIA -->
+        <section id="gastronomia" class="scroll-mt-24 space-y-8">
+            <div class="border-l-[12px] border-orange-600 pl-5">
+                <h2 class="text-3xl font-black text-orange-600 uppercase">Gastronomia</h2>
+                <p class="text-orange-500 font-bold text-sm uppercase tracking-widest mt-1">Requisito: Idade mínima 16 anos</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Confeitaria Manhã -->
+                <div class="bg-white p-8 rounded-[40px] shadow-lg border-t-[6px] border-orange-600 course-card">
+                    <h4 class="font-black text-xl text-gray-800 uppercase mb-4">Confeitaria (Manhã)</h4>
+                    <div class="space-y-2 text-center">
+                        <a href="https://forms.gle/xHyhhrdH4YUAHQXo9" target="_blank" class="block bg-orange-600 text-white p-3 rounded-xl font-black text-[10px] uppercase">Confeitaria Básica</a>
+                        <a href="https://forms.gle/gUEFpCPo87UBfhU4A" target="_blank" class="block bg-orange-600 text-white p-3 rounded-xl font-black text-[10px] uppercase">Cones Recheados</a>
+                        <a href="https://forms.gle/8iArfd47RCfP5e5c8" target="_blank" class="block bg-orange-600 text-white p-3 rounded-xl font-black text-[10px] uppercase">Bolos Gelados</a>
+                    </div>
+                </div>
+                <!-- Especial Páscoa (Laranja padrão tailwind bg-orange-600) -->
+                <div class="bg-orange-600 p-8 rounded-[50px] text-white shadow-2xl course-card border-t-[6px] border-white/30">
+                    <h4 class="font-black text-2xl uppercase italic">Especial de Páscoa</h4>
+                    <div class="mt-6 space-y-4">
+                        <a href="https://forms.gle/UAzzZ2ptTyWRTb2B8" target="_blank" class="flex justify-between items-center bg-white p-4 rounded-2xl border border-white/20 hover:bg-white/90 transition-all text-orange-600">
+                            <span class="text-[11px] font-black uppercase tracking-widest">Ovos de Páscoa (Manhã)</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="https://forms.gle/BqF5mEAPvwQMeZgNA" target="_blank" class="flex justify-between items-center bg-white p-4 rounded-2xl border border-white/20 hover:bg-white/90 transition-all text-orange-600">
+                            <span class="text-[11px] font-black uppercase tracking-widest">Sobremesas de Páscoa (Tarde)</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- Tarde -->
+                <div class="bg-white p-8 rounded-[40px] shadow-lg border-t-[6px] border-orange-600 course-card">
+                    <h4 class="font-black text-xl text-gray-800 uppercase mb-4">Panificação & Bolos (Tarde)</h4>
+                    <div class="space-y-2 text-center">
+                        <a href="https://forms.gle/FMAzYRF2aSPSQN7v9" target="_blank" class="block bg-orange-600 text-white p-4 rounded-xl font-black text-[10px] uppercase shadow-lg">Bolos Caseirinhos</a>
+                        <a href="https://forms.gle/38VWgxB1yjFZJKMDA" target="_blank" class="block bg-orange-600 text-white p-3 rounded-xl font-black text-[10px] uppercase">Pães Artesanais</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COSTURA -->
+        <section id="costura" class="scroll-mt-24 space-y-8">
+            <div class="border-l-[12px] border-teal-600 pl-5">
+                <h2 class="text-3xl font-black text-teal-600 uppercase">Moda e Costura</h2>
+                <p class="text-teal-500 font-bold text-sm uppercase tracking-widest mt-1">Requisito: Idade mínima 16 anos</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-[40px] border-t-[6px] border-teal-600 shadow-lg course-card">
+                    <h4 class="font-black text-xl text-gray-800 uppercase mb-4 leading-tight">Costura Básica</h4>
+                    <div class="space-y-2">
+                        <a href="https://forms.gle/fX4z51UEdd3Avogq6" target="_blank" class="block text-center bg-teal-600 text-white p-3 rounded-xl font-black text-[10px] uppercase shadow-md">Tarde • Roseiral</a>
+                        <a href="https://forms.gle/zJk9RZTGssQj8hXR7" target="_blank" class="block text-center bg-teal-600 text-white p-3 rounded-xl font-black text-[10px] uppercase shadow-md">Noite • Roseiral</a>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-[40px] border-t-[6px] border-teal-600 shadow-lg flex flex-col justify-between course-card">
+                    <div>
+                        <h4 class="font-black text-xl text-gray-800 uppercase">Corte e Costura</h4>
+                        <p class="text-[11px] text-teal-600 font-bold uppercase mt-1 italic tracking-widest italic">Tarde • Roseiral</p>
+                    </div>
+                    <a href="https://forms.gle/8CxRNeUUBjhok1cy5" target="_blank" class="mt-8 block w-full text-center bg-teal-600 text-white font-black py-4 rounded-2xl uppercase text-xs">Inscrever Online</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVIÇOS E GESTÃO -->
+        <section id="servicos" class="scroll-mt-24 space-y-8">
+            <div class="border-l-[12px] border-blue-900 pl-5">
+                <h2 class="text-3xl font-black text-blue-900 uppercase">Gestão e Tecnologia</h2>
+                <p class="text-blue-900 font-bold text-sm uppercase tracking-widest mt-1">Requisito: Idade mínima 16 anos (Exceto Cuidador)</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Cuidador -->
+                <div class="bg-blue-900 text-white p-10 rounded-[60px] shadow-2xl md:col-span-2 course-card flex flex-col md:flex-row justify-between items-center gap-8 border-t-[6px] border-blue-700">
+                    <div class="text-center md:text-left">
+                        <h4 class="font-black text-4xl uppercase italic leading-none">Cuidador de Idosos</h4>
+                        <p class="text-yellow-400 font-bold text-sm mt-3 uppercase tracking-widest">Noite • Roseiral • 162 Horas</p>
+                        <p class="text-[10px] uppercase font-bold mt-2 opacity-70">Requisito: Ensino Fundamental Completo & 18 anos</p>
+                    </div>
+                    <a href="https://forms.gle/XkgKnTkVJYZrwWDC6" target="_blank" class="bg-yellow-400 text-blue-900 px-10 py-5 rounded-[24px] font-black uppercase text-sm shadow-xl hover:scale-105 transition-transform">Inscrever Agora</a>
+                </div>
+                <!-- Gestão -->
+                <div class="bg-white p-8 rounded-[40px] shadow-lg border-t-[6px] border-blue-900 course-card">
+                    <div class="flex items-center gap-2 mb-4">
+                        <h4 class="font-black text-xl text-gray-800 uppercase">Negócios & Vendas</h4>
+                    </div>
+                    <div class="space-y-3">
+                        <div>
+                            <a href="https://forms.gle/bqw31mhQ7XP1TQqW8" target="_blank" class="flex items-center justify-center gap-2 bg-blue-900 text-white p-3 rounded-xl font-black text-[10px] uppercase">
+                                <span>Técnica de Vendas (Noite)</span>
+                                <span class="badge-senac-yellow">SENAC</span>
+                            </a>
+                        </div>
+                        <div>
+                            <p class="text-[9px] font-black uppercase text-blue-400 mb-1">Unid. Roseiral</p>
+                            <a href="https://forms.gle/oQQnVYcaf6tpe5gi6" target="_blank" class="block text-center bg-blue-900 text-white p-3 rounded-xl font-black text-[10px] uppercase">Empreender Redes Sociais (Tarde)</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Tecnologia -->
+                <div class="bg-white p-8 rounded-[40px] shadow-lg border-t-[6px] border-blue-900 course-card">
+                    <h4 class="font-black text-xl text-gray-800 uppercase mb-4">Informática</h4>
+                    <div class="space-y-3">
+                        <a href="https://forms.gle/fayFHf5PuUeUVF7b8" target="_blank" class="block text-center bg-blue-900 text-white p-3 rounded-xl font-black text-[10px] uppercase">Informática Básica (Noite)</a>
+                        <a href="https://forms.gle/S6wmQQymELAHQn958" target="_blank" class="block text-center bg-blue-900 text-white p-3 rounded-xl font-black text-[10px] uppercase">Canva Iniciantes (Manhã)</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- JOVENS -->
+        <section id="jovens" class="scroll-mt-24 bg-gradient-brand text-white p-12 rounded-[70px] shadow-2xl relative overflow-hidden">
+            <div class="relative z-10">
+                <div class="text-center md:text-left mb-8">
+                    <h2 class="text-4xl font-black uppercase text-yellow-400 italic">Projeto Jovens</h2>
+                    <p class="text-white/80 font-bold text-sm uppercase tracking-widest mt-1">Público Alvo: 15 a 17 anos</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-10">
+                    <div class="bg-white/10 p-8 rounded-[40px] border border-white/20 backdrop-blur-sm border-t-[6px] border-yellow-400">
+                        <h4 class="font-black text-xl uppercase mb-6 italic tracking-tight">Manutenção de Celular</h4>
+                        <div class="grid grid-cols-2 gap-4 text-center">
+                            <a href="https://forms.gle/z6dXfsNy8Aw8P7FM6" target="_blank" class="bg-yellow-400 text-blue-900 p-4 rounded-2xl font-black text-xs uppercase shadow-lg">Manhã</a>
+                            <a href="https://forms.gle/s5tArghFydKkW9Ha8" target="_blank" class="bg-yellow-400 text-blue-900 p-4 rounded-2xl font-black text-xs uppercase shadow-lg">Tarde</a>
+                        </div>
+                    </div>
+                    <div class="bg-white/10 p-8 rounded-[40px] border border-white/20 backdrop-blur-sm border-t-[6px] border-yellow-400">
+                        <h4 class="font-black text-xl uppercase mb-6 italic tracking-tight">Informática Básica</h4>
+                        <div class="grid grid-cols-2 gap-4 text-center">
+                            <a href="https://forms.gle/s9RBtBzPe85ydpeT6" target="_blank" class="bg-yellow-400 text-blue-900 p-4 rounded-2xl font-black text-xs uppercase shadow-lg">Manhã</a>
+                            <a href="https://forms.gle/XoXjefjHZdV66TEx8" target="_blank" class="bg-yellow-400 text-blue-900 p-4 rounded-2xl font-black text-xs uppercase shadow-lg">Tarde</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rodapé -->
+        <footer class="bg-gray-900 text-white p-16 rounded-[80px] text-center border-t-[12px] border-yellow-400">
+            <h4 class="font-black text-2xl uppercase mb-12 text-yellow-400 italic">Unidades de Atendimento</h4>
+            <div class="grid md:grid-cols-2 gap-12 text-xs uppercase font-black tracking-[0.2em]">
+                <div class="bg-white/5 p-10 rounded-[40px] border border-white/10">
+                    <p class="text-blue-400 mb-3 text-lg">Unidade Roseiral (Sede)</p>
+                    <p class="opacity-60 leading-relaxed italic">Rua Roseiral, 77<br>Jardim Interlagos</p>
+                </div>
+                <div class="bg-white/5 p-10 rounded-[40px] border border-white/10">
+                    <p class="text-blue-400 mb-3 text-lg">Espaço Araucária</p>
+                    <p class="opacity-60 leading-relaxed italic">Rua Guararapes, 331<br>Jardim Higienópolis</p>
+                </div>
+            </div>
+            <p class="mt-16 text-[10px] opacity-40 uppercase font-bold tracking-[0.3em]">© 2026 Clube de Mães Unidas - Londrina/PR</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
